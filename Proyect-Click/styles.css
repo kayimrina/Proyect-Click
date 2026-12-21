@@ -1,0 +1,127 @@
+body{
+    margin:0;
+    background-color: rgb(156, 156, 156);
+    font-size: 17px;
+    font-family: sans-serif;
+    display: flex; /*Needed to display 3 columns and take all website*/
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* upnav */
+
+.first-nav{
+    background-color: rgb(138, 9, 9);
+    display:flex;
+    gap:20px;
+    padding-left: 10px;
+
+
+}
+
+.element-nav{
+    color: white;
+    font-family: sans-serif;
+    cursor: pointer;
+    padding: 10px;
+    background-color: rgb(187, 32, 32);
+    border-radius: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: none;
+}
+
+.element-nav:hover{
+    background-color: rgb(196, 59, 59);
+}
+
+.element-nav:active{
+    transform: translateY(2px) scale(0.98);
+}
+
+/*Column structure*/
+
+.column-contain{
+    display: flex;
+    flex: 1;
+}
+
+.column{
+    flex: 1; /*every column have same size*/
+    border: 2px solid rgb(138, 9, 9);
+    border-radius: 5px;
+
+}
+
+.column:nth-child(2){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.column:nth-child(3){
+    display: flex;
+    flex-direction: column;
+}
+
+/*Literally the whole game, click this button*/
+
+.click{
+    background-color: rgb(187, 32, 32);
+    color: white;
+    border: 2px solid black;
+    padding: 5px 12px 5px 12px;
+}
+
+.click:hover{
+    background-color: rgb(196, 59, 59);
+}
+
+.click:active{
+    transform: translateY(2px) scale(0.98);
+}
+
+/*Upgrade column*/
+
+.upgrade{
+    background-color: rgb(187, 32, 32);
+    color: white;
+    border: 2px solid black;
+    margin-top: 5px;
+}
+
+.upgrade:hover{
+    background-color: rgb(196, 59, 59);
+}
+
+.upgrade:active{
+    transform: translateY(2px) scale(0.98);
+}
+
+/*Clicker style (Change how looks the button )*/
+
+.modal{
+    position: fixed;
+    z-index: 5;
+    background-color: rgb(65, 65, 65, 0.7);
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;  /*Top and left added to be sure our transparence start in up-left corner*/
+    left: 0;
+}
+
+.looks-modal{
+
+    background-color: rgb(255, 150, 150);
+    
+}
+
+/*This style below also can works for more modals if it will be necessary*/
+.is-hidden{
+    display:none
+}
+
