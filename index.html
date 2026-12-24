@@ -28,17 +28,23 @@
         </div>
     <!-- Third column -->
         <div class="column">
-            <button class="upgrade">upgrade lvl <span class="level-first-upgrade">0</span> (cost 10) add +1 power click</button>
-            <button class="upgrade" id>better upgrade lvl <span class="level-second-upgrade">0</span> (cost 100) add +5 power click</button>
+            <div class="separator">Power Click</div>
+            <button class="upgrade">upgrade lvl <span class="level-first-upgrade">0</span> (cost <span class="level-upgrade-cost">10</span>) add +1 power click</button>
+            <button class="upgrade">better upgrade lvl <span class="level-second-upgrade">0</span> (cost <span class="level-betterupgrade-cost">100</span>) add +5 power click</button>
             <button class="upgrade">upgrade</button>
+            <div class="separator">Passive Click</div>
         </div>
     </div>
     <!-- Settings button looks modal -->
     <div class="modal is-hidden"> 
         <div class="looks-modal">
-        <button class="close-modal">x</button>
-        <h1> MODAL </h1>
-        <p>Prueba para ver que funciona</p>
+            <button class="close-modal">x</button>
+
+            <button class="looks-color reset-color">Red</button>
+            <button class="unlock-looks-color pink-color">Pink <span class="cost-color">(cost: 100)</span></button>
+            <button class="unlock-looks-color blue-color">Blue <span class="cost-color">(cost: 100)</span></button>
+            <button class="unlock-looks-color rainbow-color">Rainbow <span class="cost-color">(cost: 1000)</span></button>
+            
         </div>
     </div>
 

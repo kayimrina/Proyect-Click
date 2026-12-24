@@ -1,5 +1,5 @@
-body{
-    margin:0;
+body {
+    margin: 0;
     background-color: rgb(156, 156, 156);
     font-size: 17px;
     font-family: sans-serif;
@@ -10,16 +10,14 @@ body{
 
 /* upnav */
 
-.first-nav{
+.first-nav {
     background-color: rgb(138, 9, 9);
-    display:flex;
-    gap:20px;
+    display: flex;
+    gap: 20px;
     padding-left: 10px;
-
-
 }
 
-.element-nav{
+.element-nav {
     color: white;
     font-family: sans-serif;
     cursor: pointer;
@@ -31,77 +29,82 @@ body{
     border: none;
 }
 
-.element-nav:hover{
+.element-nav:hover {
     background-color: rgb(196, 59, 59);
 }
 
-.element-nav:active{
+.element-nav:active {
     transform: translateY(2px) scale(0.98);
 }
 
 /*Column structure*/
 
-.column-contain{
+.column-contain {
     display: flex;
     flex: 1;
 }
 
-.column{
+.column {
     flex: 1; /*every column have same size*/
     border: 2px solid rgb(138, 9, 9);
     border-radius: 5px;
-
 }
 
-.column:nth-child(2){
+.column:nth-child(2) {
     display: flex;
     justify-content: center;
     align-items: center;
-
 }
 
-.column:nth-child(3){
+.column:nth-child(3) {
     display: flex;
     flex-direction: column;
 }
 
 /*Literally the whole game, click this button*/
 
-.click{
+.click {
     background-color: rgb(187, 32, 32);
     color: white;
     border: 2px solid black;
     padding: 5px 12px 5px 12px;
 }
 
-.click:hover{
+.click:hover {
     background-color: rgb(196, 59, 59);
 }
 
-.click:active{
+.click:active {
     transform: translateY(2px) scale(0.98);
 }
 
 /*Upgrade column*/
 
-.upgrade{
+.separator {
+    background-color: rgb(131, 12, 12);
+    color: white;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.upgrade {
     background-color: rgb(187, 32, 32);
     color: white;
     border: 2px solid black;
     margin-top: 5px;
 }
 
-.upgrade:hover{
+.upgrade:hover {
     background-color: rgb(196, 59, 59);
 }
 
-.upgrade:active{
+.upgrade:active {
     transform: translateY(2px) scale(0.98);
 }
 
 /*Clicker style (Change how looks the button )*/
 
-.modal{
+.modal {
     position: fixed;
     z-index: 5;
     background-color: rgb(65, 65, 65, 0.7);
@@ -110,18 +113,104 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    top: 0;  /*Top and left added to be sure our transparence start in up-left corner*/
+    top: 0; /*Top and left added to be sure our transparence start in up-left corner*/
     left: 0;
 }
 
-.looks-modal{
-
+.looks-modal {
     background-color: rgb(255, 150, 150);
-    
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    max-width: 480px;
+    padding: 16px;
+    border: solid black 2px;
+    border-radius: 10px;
 }
 
 /*This style below also can works for more modals if it will be necessary*/
-.is-hidden{
-    display:none
+.is-hidden {
+    display: none;
 }
 
+.close-modal {
+    background-color: rgb(187, 32, 32);
+    grid-column: 1 / -1;
+    justify-self: end;
+    margin: -10px -10px -10px 0px;
+    border: solid black 2px;
+    border-radius: 4px;
+
+}
+
+
+.looks-color{
+    background-color: rgb(187, 32, 32);
+    border: solid black 2px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.unlock-looks-color{
+    background-color: rgba(138, 9, 9, 0.18);
+    color: rgb(60, 15, 15);
+    opacity: 0.75;
+    filter: grayscale(40%);
+    border: 2px dashed rgba(138, 9, 9, 0.75);
+    border-radius: 6px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.unlock-looks-color:hover {
+    opacity: 0.92;
+    background-color: rgba(138, 9, 9, 0.28);
+}
+
+.looks-color:hover{
+    background-color: rgb(196, 59, 59);
+}
+
+.looks-color:active{
+    transform: translateY(2px) scale(0.98);
+}
+
+
+.click.background-pink {
+    background-color: rgb(255, 94, 175);
+}
+
+.click.background-pink:hover {
+    background-color: rgb(255, 146, 201); 
+}
+
+.click.background-blue{
+    background-color: rgb(46, 126, 254);
+}
+
+.click.background-blue:hover{
+    background-color: rgb(103, 161, 255);
+}
+
+@keyframes rainbow {
+    0%   { background-color: #ff4b4b; } 
+    20%  { background-color: #ffa500; } 
+    40%  { background-color: #ffd700; } 
+    60%  { background-color: #4caf50; } 
+    80%  { background-color: #2196f3; } 
+    100% { background-color: #ff4b4b; } 
+}
+
+
+.click.background-rainbow {
+    animation: rainbow 4s linear infinite;
+}
+
+.click.background-rainbow:hover {
+    animation-duration: 1.5s;
+}
